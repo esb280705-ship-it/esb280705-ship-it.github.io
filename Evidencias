@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evidencias - Reporte de Autoaprendizaje</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Merriweather:wght@700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Merriweather', serif; }
+        .card { break-inside: avoid; } 
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 p-8">
+
+    <div class="max-w-4xl mx-auto">
+        <!-- Encabezado -->
+        <header class="mb-12 text-center">
+            <h1 class="text-4xl font-bold text-gray-900 mb-2">Evidencias</h1>
+            <p class="text-xl text-gray-600">Reporte de Autoaprendizaje "Soft Skills"</p>
+        </header>
+
+        <!-- Evidencia 1: Radar Chart -->
+        <div class="card bg-blue-50 p-6 rounded-xl shadow-lg border-2 border-blue-100 mb-10">
+            <h3 class="text-2xl font-bold mb-6 text-blue-900 border-b-2 border-blue-200 pb-2">
+                Rueda de Competencias (Día 2)
+            </h3>
+            <div class="flex justify-center w-full overflow-x-auto">
+                <svg width="400" height="350" viewBox="0 0 400 350" id="radarChart" class="font-sans"></svg>
+            </div>
+            <p class="text-center text-sm text-blue-600 mt-4 italic">El área azul representa mi nivel inicial.</p>
+        </div>
+
+        <!-- Evidencia 2: Tabla Comparativa -->
+        <div class="card bg-green-50 p-6 rounded-xl shadow-lg border-2 border-green-100 mb-10">
+            <h3 class="text-2xl font-bold mb-6 text-green-900 border-b-2 border-green-200 pb-2">
+                Tabla Comparativa entre "Jefe y lider" (Día 6)
+            </h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-2xl mx-auto">
+                <!-- Encabezados -->
+                <div class="bg-red-100 p-4 rounded-t-lg border-t-4 border-red-500 text-center">
+                    <h4 class="font-bold text-red-800 text-lg">Jefe Autocrático</h4>
+                   
+                </div>
+                <div class="bg-green-100 p-4 rounded-t-lg border-t-4 border-green-500 text-center">
+                    <h4 class="font-bold text-green-800 text-lg">LÍDER Colaborativo</h4>
+                
+                </div>
+                
+                <!-- Filas -->
+                <div class="bg-red-50 p-3 border-l-4 border-red-300 flex items-center justify-center text-center">Manda a las personas sin fundamentos</div>
+                <div class="bg-green-50 p-3 border-l-4 border-green-300 flex items-center justify-center text-center">Aconseja y te guía en tu proceso de aprendizaje</div>
+
+                <div class="bg-red-50 p-3 border-l-4 border-red-300 flex items-center justify-center text-center">Te inspira miedo en su actuar</div>
+                <div class="bg-green-50 p-3 border-l-4 border-green-300 flex items-center justify-center text-center">Te inspira confianza en todo momento</div>
+
+                <div class="bg-red-50 p-3 border-l-4 border-red-300 flex items-center justify-center text-center">Se adjudica el crédito por completo siempre</div>
+                <div class="bg-green-50 p-3 border-l-4 border-green-300 flex items-center justify-center text-center">Dice "nosotros" (Comparte el reconocimiento por igual)</div>
+
+                <div class="bg-red-50 p-3 border-l-4 border-red-300 flex items-center justify-center text-center rounded-b-lg md:rounded-b-none">Siempre busca culpables</div>
+                <div class="bg-green-50 p-3 border-l-4 border-green-300 flex items-center justify-center text-center rounded-b-lg">Busca buenas soluciones en todo momento</div>
+            </div>
+        </div>
+
+        <!-- Evidencia 3: Diagrama de Flujo -->
+        <div class="card bg-purple-50 p-6 rounded-xl shadow-lg border-2 border-purple-100 mb-10">
+            <h3 class="text-2xl font-bold mb-6 text-purple-900 border-b-2 border-purple-200 pb-2">
+                Diagrama de Flujo de la estrategia de mediacion "Desahogo controlado" (Día 9)
+            </h3>
+            <div class="flex justify-center w-full overflow-x-auto">
+                <svg width="350" height="500" viewBox="0 0 350 500" class="font-sans">
+                    <defs>
+                        <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto">
+                            <polygon points="0 0, 10 3.5, 0 7" fill="#4b5563" />
+                        </marker>
+                    </defs>
+                    
+                    <g transform="translate(75, 10)">
+                        <rect x="0" y="0" width="200" height="40" rx="20" fill="#fee2e2" stroke="#dc2626" stroke-width="2" />
+                        <text x="100" y="25" text-anchor="middle" class="text-sm font-bold fill-red-800">Paso 1: Detectar el problema</text>
+                    </g>
+                    <line x1="175" y1="50" x2="175" y2="75" stroke="#4b5563" stroke-width="2" marker-end="url(#arrowhead)" />
+
+                    <g transform="translate(75, 80)">
+                        <rect x="0" y="0" width="200" height="50" fill="#e0f2fe" stroke="#0284c7" stroke-width="2" />
+                        <text x="100" y="20" text-anchor="middle" class="text-xs font-bold fill-sky-900">Paso 2:</text>
+                        <text x="100" y="35" text-anchor="middle" class="text-sm fill-sky-800">Cambiar del espacio inicial</text>
+                    </g>
+                    <line x1="175" y1="130" x2="175" y2="155" stroke="#4b5563" stroke-width="2" marker-end="url(#arrowhead)" />
+
+                    <g transform="translate(75, 160)">
+                        <polygon points="100,0 200,30 100,60 0,30" fill="#fef3c7" stroke="#d97706" stroke-width="2" />
+                        <text x="100" y="25" text-anchor="middle" class="text-xs font-bold fill-amber-900">Establecer una regla:</text>
+                        <text x="100" y="40" text-anchor="middle" class="text-xs fill-amber-800">"Prohibido Interrumpir"</text>
+                    </g>
+                    <line x1="175" y1="220" x2="175" y2="245" stroke="#4b5563" stroke-width="2" marker-end="url(#arrowhead)" />
+
+                    <g transform="translate(75, 250)">
+                        <rect x="0" y="0" width="200" height="50" fill="#dcfce7" stroke="#16a34a" stroke-width="2" />
+                        <text x="100" y="20" text-anchor="middle" class="text-xs font-bold fill-green-900">Paso 3: Desahogo </text>
+                        <text x="100" y="35" text-anchor="middle" class="text-sm fill-green-800">"Como se siente cada parte"</text>
+                    </g>
+                    <line x1="175" y1="300" x2="175" y2="325" stroke="#4b5563" stroke-width="2" marker-end="url(#arrowhead)" />
+
+                    <g transform="translate(75, 330)">
+                        <rect x="0" y="0" width="200" height="50" fill="#f3e8ff" stroke="#9333ea" stroke-width="2" />
+                        <text x="100" y="20" text-anchor="middle" class="text-xs font-bold fill-purple-900">Paso 4: Negociar</text>
+                        <text x="100" y="35" text-anchor="middle" class="text-sm fill-purple-800">Lluvia de ideas para la solucionar</text>
+                    </g>
+                    <line x1="175" y1="380" x2="175" y2="405" stroke="#4b5563" stroke-width="2" marker-end="url(#arrowhead)" />
+
+                    <g transform="translate(75, 410)">
+                        <rect x="0" y="0" width="200" height="40" rx="9" fill="#e5e7eb" stroke="#374154" stroke-width="2" />
+                        <text x="100" y="25" text-anchor="middle" class="text-sm font-bold fill-gray-800">Firmar los acuerdos generados</text>
+                    </g>
+                </svg>
+            </div>
+        </div>
+
+        <!-- Evidencia 4: Diagrama de Ishikawa -->
+        <div class="card bg-red-50 p-6 rounded-xl shadow-lg border-2 border-red-100 mb-10">
+            <h3 class="text-2xl font-bold mb-6 text-red-900 border-b-2 border-red-200 pb-2">
+                Diagrama de Ishikawa (Día 11)
+            </h3>
+            <div class="flex justify-center w-full overflow-x-auto">
+                <svg width="600" height="300" viewBox="0 0 600 300" class="font-sans bg-white rounded-lg border border-gray-200">
+                    <!-- Espina Central -->
+                    <line x1="5" y1="150" x2="450" y2="150" stroke="#1f2937" stroke-width="3" />
+                    
+                    <!-- Cabeza (Problema) -->
+                    <rect x="460" y="110" width="145" height="80" rx="5" fill="#fee2e2" stroke="#dc2626" stroke-width="2" transform="translate(-10,0)" />
+                    <text x="525" y="140" text-anchor="middle" class="text-sm font-bold fill-red-900">"Falta de</text>
+                    <text x="525" y="160" text-anchor="middle" class="text-sm font-bold fill-red-900">Concentración"</text>
+
+                    <!-- Espinas Superiores -->
+                    <g>
+                        <line x1="150" y1="150" x2="100" y2="50" stroke="#4b5563" stroke-width="2" />
+                        <text x="100" y="40" text-anchor="middle" class="text-sm font-bold fill-blue-800 uppercase" style="text-shadow: 0px 0px 3px white;">ENTORNO</text>
+                        <text x="100" y="70" text-anchor="end" class="text-xs fill-gray-600">- Entorno con ruido</text>
+                        <text x="120" y="90" text-anchor="end" class="text-xs fill-gray-600">- Música alta alrededor</text>
+                    </g>
+                    <g>
+                        <line x1="350" y1="150" x2="300" y2="50" stroke="#4b5563" stroke-width="2" />
+                        <text x="300" y="40" text-anchor="middle" class="text-sm font-bold fill-blue-800 uppercase" style="text-shadow: 0px 0px 3px white;">MÉTODO</text>
+                        <text x="280" y="70" text-anchor="end" class="text-xs fill-gray-600">- Textos difíciles</text>
+                        <text x="290" y="90" text-anchor="end" class="text-xs fill-gray-600">- No tomar descansos</text>
+                    </g>
+
+                    <!-- Espinas Inferiores -->
+                    <g>
+                        <line x1="150" y1="150" x2="100" y2="250" stroke="#4b5563" stroke-width="2" />
+                        <text x="100" y="270" text-anchor="middle" class="text-sm font-bold fill-blue-800 uppercase" style="text-shadow: 0px 0px 3px white;">HERRAMIENTAS</text>
+                        <text x="90" y="230" text-anchor="end" class="text-xs fill-gray-600">- Silla incómoda</text>
+                        <text x="90" y="210" text-anchor="end" class="text-xs fill-gray-600">-Sin audífonos</text>
+                    </g>
+                    <g>
+                        <line x1="350" y1="150" x2="300" y2="250" stroke="#4b5563" stroke-width="2" />
+                        <text x="300" y="270" text-anchor="middle" class="text-sm font-bold fill-blue-800 uppercase" style="text-shadow: 0px 0px 3px white;">PERSONA</text>
+                        <text x="310" y="230" text-anchor="end" class="text-xs fill-gray-600">- Ser susceptible a tener ansiedad</text>
+                        <text x="290" y="210" text-anchor="end" class="text-xs fill-gray-600">- Tener cansancio</text>
+                    </g>
+                </svg>
+            </div>
+        </div>
+
+        <!-- Evidencia 5: Brainstorming -->
+        <div class="card bg-yellow-50 p-6 rounded-xl shadow-lg border-2 border-yellow-100 mb-10">
+            <h3 class="text-2xl font-bold mb-6 text-yellow-900 border-b-2 border-yellow-200 pb-2">
+                Evidencia 5: Brainstorming (Día 13)
+            </h3>
+            <div class="flex justify-center w-full overflow-x-auto">
+                <svg width="500" height="400" viewBox="0 0 500 400" class="font-sans">
+                    <!-- Líneas -->
+                    <line x1="250" y1="200" x2="100" y2="100" stroke="#9ca3af" stroke-width="2" stroke-dasharray="5,5" />
+                    <line x1="250" y1="200" x2="400" y2="100" stroke="#9ca3af" stroke-width="2" stroke-dasharray="5,5" />
+                    <line x1="250" y1="200" x2="100" y2="300" stroke="#9ca3af" stroke-width="2" stroke-dasharray="5,5" />
+                    <line x1="250" y1="200" x2="400" y2="300" stroke="#9ca3af" stroke-width="2" stroke-dasharray="5,5" />
+                    <line x1="250" y1="200" x2="250" y2="80" stroke="#9ca3af" stroke-width="2" stroke-dasharray="5,5" />
+                    <line x1="250" y1="200" x2="250" y2="350" stroke="#22c55e" stroke-width="4" />
+
+                    <!-- Nodo Central -->
+                    <circle cx="250" cy="200" r="60" fill="#eff6ff" stroke="#2563eb" stroke-width="3" />
+                    <text x="250" y="195" text-anchor="middle" class="text-sm font-bold fill-blue-900">Mejorar</text>
+                    <text x="250" y="215" text-anchor="middle" class="text-sm font-bold fill-blue-900">Participación COE</text>
+
+                    <!-- Nodos -->
+                    <ellipse cx="100" cy="100" rx="50" ry="30" fill="white" stroke="#6b7280" stroke-width="2" />
+                    <text x="100" y="105" text-anchor="middle" class="text-xs fill-gray-700">Rotar líder</text>
+
+                    <ellipse cx="400" cy="100" rx="50" ry="30" fill="white" stroke="#6b7280" stroke-width="2" />
+                    <text x="400" y="105" text-anchor="middle" class="text-xs fill-gray-700">Tótem de palabra</text>
+
+                    <ellipse cx="100" cy="300" rx="50" ry="30" fill="white" stroke="#6b7280" stroke-width="2" />
+                    <text x="100" y="305" text-anchor="middle" class="text-xs fill-gray-700">Stand-up meetings</text>
+
+                    <ellipse cx="250" cy="80" rx="50" ry="30" fill="white" stroke="#6b7280" stroke-width="2" />
+                    <text x="250" y="85" text-anchor="middle" class="text-xs fill-gray-700">Multas ($)</text>
+
+                    <ellipse cx="400" cy="300" rx="60" ry="35" fill="#f0fdf4" stroke="#16a34a" stroke-width="3" />
+                    <text x="400" y="295" text-anchor="middle" class="text-xs font-bold fill-green-800">Feedback</text>
+                    <text x="400" y="310" text-anchor="middle" class="text-xs font-bold fill-green-800">Anónimo (WINNER)</text>
+
+                    <ellipse cx="250" cy="350" rx="50" ry="30" fill="white" stroke="#6b7280" stroke-width="2" />
+                    <text x="250" y="355" text-anchor="middle" class="text-xs fill-gray-700">WhatsApp Serio</text>
+                </svg>
+            </div>
+        </div>
+
+        <!-- Evidencia 6: Tabla Pomodoro -->
+        <div class="card bg-orange-50 p-6 rounded-xl shadow-lg border-2 border-orange-100">
+            <h3 class="text-2xl font-bold mb-6 text-orange-900 border-b-2 border-orange-200 pb-2">
+                Registro tecnica Pomodoro en el día 17:
+            </h3>
+            <div class="bg-orange-50 rounded-lg border-2 border-orange-200 overflow-hidden">
+                <div class="bg-orange-200 p-2 flex justify-between items-center px-4">
+                    <span class="font-bold text-orange-900">Fecha: Día 17</span>
+                    <span class="text-orange-800 text-sm">Objetivo: Técnica Pomodoro (25/5)</span>
+                </div>
+                <table class="w-full text-sm text-left">
+                    <thead class="bg-orange-100 text-orange-900">
+                        <tr>
+                            <th class="p-3 border-b border-orange-200">Horario</th>
+                            <th class="p-3 border-b border-orange-200">Actividad</th>
+                            <th class="p-3 border-b border-orange-200 text-center">Estado</th>
+                            <th class="p-3 border-b border-orange-200">Comentarios</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-orange-100">
+                        <tr>
+                            <td class="p-3 font-mono text-gray-600">10:00 PM-10:25 PM</td>
+                            <td class="p-3">Lectura del termino "Growth Mindset"</td>
+                            <td class="p-3 text-center text-green-600 font-bold">Logrado</td>
+                            <td class="p-3 text-gray-500 italic">La mentalidad de crecimiento a lo que pude analizar es clave para nunca darte por vencido: ve cada uno de los errores como parte del aprendizaje y genera el pensamiento de que no te asuste si algo se pone difícil. Tambien se enfoca en que se necesita usar estrategias inteligentes para lo que quieres lograr y ser realista con lo que puedes controlar.</td>
+                        </tr>
+                        <tr class="bg-gray-50">
+                            <td class="p-3 font-mono text-gray-400">10:25 PM-10:30 PM</td>
+                            <td class="p-3 text-gray-400">Descanso para estirar</td>
+                            <td class="p-3 text-center text-gray-400">Logrado</td>
+                            <td class="p-3 text-gray-500 italic">Se generaron estiramientos variados.</td>
+
+                            <td class="p-3"></td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 font-mono text-gray-600">10:30 PM-10:55 PM</td>
+                            <td class="p-3">Análisis Caso Shackleton</td>
+                            <td class="p-3 text-center text-green-600 font-bold">Logrado</td>
+                            <td class="p-3 text-gray-500 italic">Fue un gran analisis .</td>
+                        </tr>
+                        <tr class="bg-gray-50">
+                            <td class="p-3 font-mono text-gray-400">10:55 PM-11:00 PM</td>
+                            <td class="p-3 text-gray-400">Descanso para tomar agua</td>
+                            <td class="p-3 text-center text-gray-400">Logrado</td>
+                            <td class="p-3"></td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 font-mono text-gray-600">11:00 PM-11:25 PM</td>
+                            <td class="p-3">Redacción Metacognición</td>
+                            <td class="p-3 text-center text-amber-500 font-bold">⚠️</td>
+                            <td class="p-3 text-gray-500 italic">Interrupción: Llamada (3 min).</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Script para generar el gráfico de radar (Rueda de Competencias) dinámicamente -->
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            const data = [
+                { label: 'Escucha Activa', value: 4 },
+                { label: 'Liderazgo', value: 5 },
+                { label: 'Gestión del tiempo', value: 3 },
+                { label: 'Resiliencia', value: 7 },
+                { label: 'Com. Verbal', value: 8 },
+                { label: 'Empatía', value: 5 },
+                { label: 'Trabajo en equipo', value: 6 },
+                { label: 'Pens. Crítico', value: 4 },
+            ];
+
+            const size = 300;
+            const center = size / 2 + 50; // offset for padding
+            const radius = 100;
+            const angleStep = (Math.PI * 2) / data.length;
+            const svg = document.getElementById('radarChart');
+
+            // Generar cuadrícula de fondo
+            [2, 4, 6, 8, 10].forEach(level => {
+                const circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+                circle.setAttribute("cx", center);
+                circle.setAttribute("cy", 175);
+                circle.setAttribute("r", radius * (level / 10));
+                circle.setAttribute("fill", "none");
+                circle.setAttribute("stroke", "#e5e7eb");
+                svg.appendChild(circle);
+            });
+
+            // Generar ejes
+            data.forEach((_, i) => {
+                const angle = i * angleStep - Math.PI / 2;
+                const x = center + Math.cos(angle) * radius;
+                const y = 175 + Math.sin(angle) * radius;
+                const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+                line.setAttribute("x1", center);
+                line.setAttribute("y1", 175);
+                line.setAttribute("x2", x);
+                line.setAttribute("y2", y);
+                line.setAttribute("stroke", "#d1d5db");
+                svg.appendChild(line);
+            });
+
+            // Generar Polígono de Datos
+            const points = data.map((d, i) => {
+                const angle = i * angleStep - Math.PI / 2;
+                const x = center + Math.cos(angle) * (radius * (d.value / 10));
+                const y = 175 + Math.sin(angle) * (radius * (d.value / 10));
+                return `${x},${y}`;
+            }).join(' ');
+
+            const polygon = document.createElementNS("http://www.w3.org/2000/svg", "polygon");
+            polygon.setAttribute("points", points);
+            polygon.setAttribute("fill", "rgba(59, 130, 246, 0.2)");
+            polygon.setAttribute("stroke", "#2563eb");
+            polygon.setAttribute("stroke-width", "2");
+            svg.appendChild(polygon);
+
+            // Generar Puntos y Etiquetas
+            data.forEach((d, i) => {
+                const angle = i * angleStep - Math.PI / 2;
+                // Posición del punto de dato
+                const px = center + Math.cos(angle) * (radius * (d.value / 10));
+                const py = 175 + Math.sin(angle) * (radius * (d.value / 10));
+                
+                // Posición del texto
+                const tx = center + Math.cos(angle) * (radius + 25);
+                const ty = 175 + Math.sin(angle) * (radius + 25);
+
+                const circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+                circle.setAttribute("cx", px);
+                circle.setAttribute("cy", py);
+                circle.setAttribute("r", "4");
+                circle.setAttribute("fill", "#1d4ed8");
+                svg.appendChild(circle);
+
+                const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
+                text.setAttribute("x", tx);
+                text.setAttribute("y", ty);
+                text.setAttribute("text-anchor", "middle");
+                text.setAttribute("dominant-baseline", "middle");
+                text.setAttribute("class", "text-xs fill-gray-600 font-bold");
+                text.textContent = d.label;
+                svg.appendChild(text);
+
+                const val = document.createElementNS("http://www.w3.org/2000/svg", "text");
+                val.setAttribute("x", tx);
+                val.setAttribute("y", ty + 12);
+                val.setAttribute("text-anchor", "middle");
+                val.setAttribute("class", "text-xs fill-blue-600 font-bold");
+                val.textContent = d.value;
+                svg.appendChild(val);
+            });
+        });
+    </script>
+</body>
+</html>
